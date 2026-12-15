@@ -1,0 +1,5 @@
+# Your personal data - never commit these
+expense_data.json
+Expense_Tracker_*.csv
+Expense_Tracker_Backup_*.json
+*.xlsx
